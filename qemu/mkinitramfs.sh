@@ -1,7 +1,7 @@
 #!/bin/bash
 # Build the tiny initramfs used for QEMU smoke tests.
 set -e
-D="$HOME/app/gki-6.12/qemu"
+D="$(cd "$(dirname "$0")" && pwd)"
 R="$D/root"
 rm -rf "$R"
 mkdir -p "$R"

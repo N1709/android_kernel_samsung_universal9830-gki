@@ -1,7 +1,7 @@
 #!/bin/bash
 # Boot the GKI Image under QEMU virt and run the smoke-test initramfs.
 set -e
-D="$HOME/app/gki-6.12/qemu"
+D="$(cd "$(dirname "$0")" && pwd)"
 K="${1:-$HOME/app/gki-6.12/kernel/out-gki-arm64/arch/arm64/boot/Image}"
 [ -s "$K" ] || { echo "no Image at $K"; exit 1; }
 exec qemu-system-aarch64 \

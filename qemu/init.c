@@ -32,9 +32,9 @@ static void cat(const char *path)
 void _start(void)
 {
 	puts("\n=== GKI 6.12 QEMU smoke test ===\n");
-	sc(34, (long)"/proc", 0755, 0, 0, 0);		/* mkdir */
-	sc(34, (long)"/sys", 0755, 0, 0, 0);
-	sc(34, (long)"/dev", 0755, 0, 0, 0);
+	sc(34, -100, (long)"/proc", 0755, 0, 0);	/* mkdirat */
+	sc(34, -100, (long)"/sys", 0755, 0, 0);
+	sc(34, -100, (long)"/dev", 0755, 0, 0);
 	sc(40, (long)"proc", (long)"/proc", (long)"proc", 0, 0);  /* mount */
 	sc(40, (long)"sysfs", (long)"/sys", (long)"sysfs", 0, 0);
 	sc(40, (long)"devtmpfs", (long)"/dev", (long)"devtmpfs", 0, 0);

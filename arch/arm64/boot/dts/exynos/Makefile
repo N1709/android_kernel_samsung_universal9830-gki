@@ -7,5 +7,10 @@ dtb-$(CONFIG_ARCH_EXYNOS) += \
 	exynos7-espresso.dtb		\
 	exynos7885-jackpotlte.dtb	\
 	exynos850-e850-96.dtb		\
+	exynos990-c1s.dtb		\
+	exynos990-r8s.dtb		\
+	exynos990-x1s.dtb		\
+	exynos990-x1slte.dtb		\
+	exynos990-z3s.dtb		\
 	exynosautov9-sadk.dtb		\
 	exynosautov920-sadk.dtb

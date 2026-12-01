@@ -182,3 +182,5 @@ sphinx_*/
 
 # bc language scripts (not LLVM bitcode)
 !kernel/time/timeconst.bc
+qemu/root/
+qemu/initramfs.cpio.gz
